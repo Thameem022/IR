@@ -1,0 +1,4 @@
+index_dir(self, base_path): This function should crawl through a nested directory of text files and generate
+an inverted index of the contents of these files. We give a simple example in the comments of hw1.py to
+illustrate what the resulting index should look like. This function should call tokenize and stemming as
+helper functions.
